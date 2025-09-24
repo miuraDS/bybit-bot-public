@@ -1,0 +1,15 @@
+﻿version: "3.8"
+services:
+  bot:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: bybit_bot
+    restart: always
+    volumes:
+      - ../logs:/app/logs
+      - ../data:/app/data
+    environment:
+      - TZ=Asia/Tokyo
+    env_file:
+      - ../config/env/.env
