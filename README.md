@@ -6,7 +6,7 @@
 
 The following is a time-series graph showing the trading history of this bot:
 
-![Trading Screenshot](./imeges/trading_screenshot.png)
+![Trading Screenshot](./images/trading_screenshot.png)
 
 ## Getting Started
 
